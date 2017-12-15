@@ -13,3 +13,6 @@
 ### Správce (dědičnost po reg. uživatel)
 * Tvorba profilu kavárny
 * Editace profilu kavárny
+* Odstranění kavárny
+* Vložení speciální nabídky
+* Vložení druhu kávy
