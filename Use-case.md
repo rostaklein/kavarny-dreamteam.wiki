@@ -1,6 +1,6 @@
 ### Diagram
 
-![](https://drive.google.com/file/d/1IQcH7zW235o5ULXpLwCgJb3jMIjML7JC/view?usp=sharing)
+![](https://lh4.googleusercontent.com/KX_K_BDxKZJhqW9lnJxzereaVljQ755NJdoHptJDW2V3IatTK47A6GqA0CP6ooTUUkh5oVhWoU5Gb6T71nA4=w3840-h1950-rw)
 
 ### Detailní use case
 
