@@ -11,5 +11,5 @@
 * Zanechání vzkazu
 
 ### Správce (dědičnost po reg. uživatel)
-Tvorba profilu kavárny
-Editace profilu kavárny
+* Tvorba profilu kavárny
+* Editace profilu kavárny
