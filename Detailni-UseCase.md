@@ -1,7 +1,7 @@
 # Detailní UseCase 1-10
 
 ## 1. Registrovat se do aplikace		
-https://github.com/rostaklein/kavarny-dreamteam/blob/master/imgDoc/1.PNG
+![UseCaseDetail](https://github.com/rostaklein/kavarny-dreamteam/blob/master/imgDoc/1.PNG)
 ## 2. Přihlásit se do aplikace		
 https://github.com/rostaklein/kavarny-dreamteam/blob/master/imgDoc/2.PNG
 ## 3. Odhlásit se z aplikace		
